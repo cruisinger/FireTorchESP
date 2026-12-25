@@ -7,10 +7,11 @@ The number of windings and of LEDs per winding is set in the web interface.
 ## Hardware
 | | ESP8266 pin |
 |---|---|
-| LED data (a level shifter is recommended) | GPIO3 (RX) |
+| LED data (a level shifter is recommended) | GPIO0 (D3) |
 | Button "next effect", to GND | GPIO14 (D5) |
 | Button "erase WiFi", to GND, hold for 3 seconds | GPIO5 (D1) |
 
+All pins in the code are GPIO numbers. The original sketch had `LED_PIN 3`, which older FastLED versions read as D3.
 The pins and the values for the first start are in [`config.h`](FireTorchESP/config.h).
 
 **Mind the power supply:** the current limit is in mA at 5 V and starts at 1000 mA. Set it to what

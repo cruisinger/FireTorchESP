@@ -5,6 +5,7 @@
 #define FASTLED_INTERNAL              // no version banner while compiling
 #define FASTLED_ALLOW_INTERRUPTS 0    // WiFi interrupts would cause flicker on the ESP8266
 #define FASTLED_INTERRUPT_RETRY_COUNT 0
+#define FASTLED_ESP8266_RAW_PIN_ORDER // LED_PIN is a GPIO number with every board setting
 #include <FastLED.h>
 
 extern CRGB leds[MAX_LEDS];

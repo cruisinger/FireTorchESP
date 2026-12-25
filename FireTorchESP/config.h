@@ -1,7 +1,7 @@
 // Everything you may want to adapt to your own torch.
 #pragma once
 
-#define FW_VERSION "2.0.0-dev"
+#define FW_VERSION "2.0.0-dev2"
 
 // ---- LED panel -------------------------------------------------------------
 // The strip is wound around a tube: LED 0 is at the bottom, each winding is one row.
@@ -19,7 +19,7 @@
 
 // ---- Pins ------------------------------------------------------------------
 #if defined(ESP8266)
-  #define LED_PIN       3    // RX on NodeMCU / D1 mini
+  #define LED_PIN       0    // D3 on NodeMCU / D1 mini (GPIO number, not the D number)
   #define EFFECT_BUTTON 14   // D5, next effect
   #define WLAN_BUTTON   5    // D1, hold to erase the WiFi credentials
 #else                        // ESP32: not tested on hardware yet
