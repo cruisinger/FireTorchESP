@@ -11,6 +11,9 @@ The number of windings and of LEDs per winding is set in the web interface.
 | Button "next effect", to GND | GPIO14 (D5) |
 | Button "erase WiFi", to GND, hold for 3 seconds | GPIO5 (D1) |
 
+I'm using a Step-down converter like this:
+https://de.aliexpress.com/item/1005008871445827.html
+
 All pins in the code are GPIO numbers. The original sketch had `LED_PIN 3`, which older FastLED versions read as D3.
 The pins and the values for the first start are in [`config.h`](FireTorchESP/config.h).
 
